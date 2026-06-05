@@ -6,6 +6,7 @@ on:
     - cron: "23 9 * * *"
 
 permissions:
+  id-token: write
   contents: read
   issues: write
 
@@ -15,6 +16,4 @@ jobs:
     steps:
       - uses: w7s-io/w7s-cloud@v1
         with:
-          token: ${{ github.token }}
           usage-check-only: true
-
